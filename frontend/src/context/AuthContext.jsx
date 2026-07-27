@@ -19,6 +19,8 @@ export const AuthProvider = ({ children }) => {
 
         } catch {
 
+            localStorage.removeItem("token");
+
             setUser(null);
 
         } finally {
